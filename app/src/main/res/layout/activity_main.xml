@@ -6,135 +6,162 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    tools:context=".MainActivity" >
+    tools:context=".MainActivity"
+    app:layout_goneMarginTop="10px">
 
-    <EditText
-        android:id="@+id/editTextText"
+    <TextView
+        android:id="@+id/textView"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:ems="10"
-        android:inputType="text"
-        android:text="Name"
-        android:hint="0"/>
+        android:text="0"
+        android:textSize="25dp"/>
 
-    <androidx.gridlayout.widget.GridLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
 
-        app:rowCount='4'
-        app:columnCount='4'>
-
-        <Button
-            android:id="@+id/button15"
-            android:layout_width="wrap_content"
+        <Spinner
+            android:id="@+id/spinner"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="0"
-            app:layout_columnWeigth = '1'
+            android:layout_weight="1"
             />
 
-        <Button
-            android:id="@+id/button16"
+        <TextView
+            android:id="@+id/textView2"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="1"
-            app:layout_columnWeigth = '1'/>
+            android:layout_weight="1"
+            android:textSize="12dp"
+            android:text="Na:" />
+
+        <Spinner
+            android:id="@+id/spinner3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <androidx.gridlayout.widget.GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:columnCount="4">
 
         <Button
-            android:id="@+id/button14"
+            android:id="@+id/button1"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="2"
-            app:layout_columnWeigth = '1'/>
+            android:text="0" />
 
         <Button
-            app:layout_columnWeigth = '1'
-            android:id="@+id/button13"
+            android:id="@+id/button2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1" />
+
+        <Button
+            android:id="@+id/button3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2" />
+
+        <Button
+            android:id="@+id/button4"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="3" />
 
         <Button
-            app:layout_columnWeigth = '1'
-            android:id="@+id/button12"
+            android:id="@+id/button5"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="4" />
 
         <Button
-            app:layout_columnWeigth = '1'
-            android:id="@+id/button11"
+            android:id="@+id/button6"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="5" />
 
         <Button
-            app:layout_columnWeigth = '1'
-            android:id="@+id/button10"
+            android:id="@+id/button7"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="6" />
 
         <Button
-            app:layout_columnWeigth = '1'
-            android:id="@+id/button9"
+            android:id="@+id/button8"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="7" />
 
         <Button
-            app:layout_columnWeigth = '1'
-            android:id="@+id/button"
+            android:id="@+id/button9"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="8" />
 
         <Button
-            app:layout_columnWeigth = '1'
-            android:id="@+id/button2"
+            android:id="@+id/button10"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="9" />
 
         <Button
-            app:layout_columnWeigth = '1'
-            android:id="@+id/button3"
+            android:id="@+id/button11"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="A" />
 
         <Button
-            app:layout_columnWeigth = '1'
-            android:id="@+id/button4"
+            android:id="@+id/button12"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="B" />
 
         <Button
-            app:layout_columnWeigth = '1'
-            android:id="@+id/button5"
+            android:id="@+id/button13"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="C" />
 
         <Button
-            app:layout_columnWeigth = '1'
-            android:id="@+id/button6"
+            android:id="@+id/button14"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="D" />
 
         <Button
-            app:layout_columnWeigth = '1'
-            android:id="@+id/button7"
+            android:id="@+id/button15"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="E" />
 
         <Button
-            app:layout_columnWeigth = '1'
-            android:id="@+id/button8"
+            android:id="@+id/button16"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="F" />
+
     </androidx.gridlayout.widget.GridLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/button26"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Button" />
+
+        <Button
+            android:id="@+id/button27"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Button" />
+    </LinearLayout>
+
 </LinearLayout>
